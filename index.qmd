@@ -2,7 +2,7 @@
 title: "Elissa Berwick"
 description: McGill Political Science
 image: "assets/190909_Watson_Elissa_Berwick_015.jpg"
-about: 
+about:
   template: trestles
   image-shape: rounded
   image-width: 20em

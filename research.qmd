@@ -4,6 +4,15 @@ title: "Research"
 
 ### Publications
 
+Berwick, Elissa. 2027. “Reform, Revival, and Revolution: Anticolonial Nationalism as Contentious Politics” *Nations and Nationalism*
+
+- Introduces new typology for understanding anticolonial nationalism as a form of contentious politics
+- Compares anti-colonial nationalist movements in Ireland, India, and Egypt in the early 20th century
+
+Berwick, Elissa, and Éric Bélanger. 2025. [“Measuring Identity in Substate Nations: Evidence from Quebec”](https://doi.org/10.1093/publius/pjaf077) *Publius: The Journal of Federalism*
+
+- Tests alternative measures of state and substate identities
+
 Berwick, Elissa and Devin Caughey. 2025. ["MODGIRT: Multidimensional Dynamic Scaling of Aggregate Survey Data"](https://doi.org/10.1017/pan.2024.25) *Political Analysis*.
 
 -   Derives multidimensional ordinal dynamic group‑level IRT model for use in estimating latent preferences from sparse survey data

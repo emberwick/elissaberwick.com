@@ -1,6 +1,6 @@
 project:
   type: website
-  
+
 resources:
   - "assets/*"
 
@@ -14,7 +14,7 @@ website:
     right:
       - href: index.qmd
         text: Home
-      - href: assets/berwick_cv0125.pdf
+      - href: assets/Berwick2026_December.pdf
         text: CV
       - research.qmd
       - teaching.qmd
@@ -22,7 +22,7 @@ website:
 
 format:
   html:
-    theme: 
+    theme:
       light: [journal, assets/fonts.scss, assets/styles-light.scss]
       dark: [journal, assets/fonts.scss, assets/styles-dark.scss]
     css: assets/styles.css
